@@ -25,3 +25,5 @@ Run every solution's examples:
 ```bash
 for f in *.py; do python "$f"; done
 ```
+
+Also: [27 lesson drills](drills/README.md).
